@@ -7,7 +7,7 @@ import (
 	"time"
 )
 
-const SupportedVersion = "codex-cli 0.167.0"
+const SupportedVersion = "codex-cli 0.177.3"
 
 type Compatibility struct {
 	Compatible                    bool
